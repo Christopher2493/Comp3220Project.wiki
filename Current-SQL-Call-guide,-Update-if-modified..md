@@ -1,3 +1,4 @@
+<pre>
 Firstly, create a DataLink object, example: DataLink Run = new DataLink();
 Database Names: doctors,schedules,patients,appointments
 Debug Commands:
@@ -32,6 +33,7 @@ Third/Fourth Commands are near identical, GetInfo/GetData,
   They take the name of the Database, The names of the variables you want, and an argument and return a string when run, GetInfo returns data  
   formatted in a string with variable names, GetData just returns all the raw values with just a space between them. Arguments finding a string must put 
   the string in ' ', such as DocName = " 'Nova Scotia'  ".
+
    Example: String Results = Run.GetInfo("doctors",Values3,"DocID < 200");
             System.out.println(Results); 
    Output:
@@ -57,5 +59,5 @@ Final Command is **ModifyData(String Database, String SetArgument,String WhereAr
     doctors Table:
     171       Nova Scotia   
 
-
+</pre>
 
